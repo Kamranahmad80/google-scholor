@@ -2,6 +2,8 @@
 
 A lightweight, open-access focused meta-search engine that aggregates results from **8 free APIs** (no API keys required) and displays clean, legal links from trusted academic sources. Beautiful card-based UI with instant results.
 
+**🌐 Live Demo:** [https://gooogle-scholor.streamlit.app/](https://gooogle-scholor.streamlit.app/)
+
 ## ✨ Features
 
 - **8 Free APIs**: arXiv, Open Library, CrossRef, DOAJ, Project Gutenberg, NCBI PubMed, Semantic Scholar, OpenAlex
